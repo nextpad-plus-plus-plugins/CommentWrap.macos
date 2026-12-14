@@ -88,6 +88,9 @@ itself on the next UI update and wraps then. Either way it behaves the same.
 
 ## Install
 
+**From Plugins Admin.** Comment Wrap is in the Nextpad++ plugin store:
+**Plugins → Plugins Admin**.
+
 **By hand.** Unzip the release archive, move the `CommentWrap` folder into
 `~/Library/Application Support/Nextpad++/plugins/`, and restart Nextpad++.
 
@@ -108,9 +111,3 @@ macOS 11 or later, with the version recorded in the file.
 ctest --test-dir build    # core tests (upstream's suite plus the port's), no host needed
 cmake --install build     # copy into the Nextpad++ plugins folder; quit Nextpad++ first
 ```
-
-## License
-
-The upstream project does not state a license; permission to port and
-distribute it has been requested from the author. The files in `vendor/`
-carry their own licenses (see `vendor/README.md`).
